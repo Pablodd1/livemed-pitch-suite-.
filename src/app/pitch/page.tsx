@@ -56,12 +56,12 @@ export default function PresentationMode() {
   }, [currentSlide]);
 
   return (
-    <main className="h-screen w-screen bg-emerald-950 text-white overflow-hidden relative flex flex-col items-center justify-center">
+    <main className="h-screen w-screen bg-blue-950 text-white overflow-hidden relative flex flex-col items-center justify-center">
       
       {/* Background Decor */}
       <div className="absolute inset-0 opacity-10 pointer-events-none">
-        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-emerald-400 rounded-full blur-[200px]" />
-        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-emerald-500 rounded-full blur-[150px]" />
+        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-cyan-400 rounded-full blur-[200px]" />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-cyan-500 rounded-full blur-[150px]" />
       </div>
 
       {/* Progress Bar */}
@@ -69,7 +69,7 @@ export default function PresentationMode() {
         <motion.div 
           initial={{ width: '0%' }}
           animate={{ width: `${((currentSlide + 1) / SLIDES.length) * 100}%` }}
-          className="h-full bg-emerald-500"
+          className="h-full bg-cyan-500"
         />
       </div>
 
@@ -95,7 +95,7 @@ export default function PresentationMode() {
                 <motion.h1 className="text-7xl md:text-[9rem] font-bold leading-tight mb-8 tracking-tighter">
                   Transforming <br /> Healthcare.
                 </motion.h1>
-                <div className="text-emerald-400 text-3xl md:text-5xl font-light">With Advanced Technology</div>
+                <div className="text-cyan-400 text-3xl md:text-5xl font-light">With Advanced Technology</div>
               </div>
             )}
 
@@ -104,12 +104,12 @@ export default function PresentationMode() {
                <div className="grid md:grid-cols-2 gap-12 items-center">
                   <div className="space-y-8">
                      <h2 className="text-5xl md:text-8xl font-black">Healthcare <br /> Is Broken.</h2>
-                     <p className="text-2xl text-emerald-100/70 max-w-lg">
+                     <p className="text-2xl text-cyan-100/70 max-w-lg">
                         70% of adults feel the system is failing. 46% delayed care due to financial barriers.
                      </p>
                   </div>
                   <div className="p-12 bg-white/5 border border-white/10 rounded-[3rem] text-center">
-                     <div className="text-8xl font-black text-emerald-500 mb-4">2,500</div>
+                     <div className="text-8xl font-black text-cyan-500 mb-4">2,500</div>
                      <div className="text-xl uppercase font-bold tracking-widest text-white/60">Patients Per Physician</div>
                   </div>
                </div>
@@ -118,7 +118,7 @@ export default function PresentationMode() {
             {/* TEAM/SIMPLE TYPE (Generic fallback for presentation) */}
             {['solution', 'market', 'segments', 'offer', 'partners', 'projections', 'valuation', 'team', 'capital', 'contact'].includes(SLIDES[currentSlide].type) && (
               <div className="text-left">
-                <div className="inline-block bg-emerald-500 text-emerald-950 px-6 py-2 rounded-full font-black text-sm uppercase tracking-widest mb-6">
+                <div className="inline-block bg-cyan-500 text-blue-950 px-6 py-2 rounded-full font-black text-sm uppercase tracking-widest mb-6">
                   {SLIDES[currentSlide].title}
                 </div>
                 <h2 className="text-6xl md:text-8xl font-bold mb-10 leading-tight">
@@ -150,7 +150,7 @@ export default function PresentationMode() {
         <button 
            onClick={nextSlide}
            aria-label="Next Slide"
-           className="p-4 rounded-full bg-emerald-500 text-emerald-950 hover:bg-emerald-400 transition-colors"
+           className="p-4 rounded-full bg-cyan-500 text-blue-950 hover:bg-cyan-400 transition-colors"
         >
           <ChevronRight className="w-6 h-6" />
         </button>

@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
 :root {
-  --primary: #064e3b; /* Emerald 900 */
-  --primary-light: #10b981; /* Emerald 500 */
-  --primary-dark: #06402b; 
-  --accent: #fbbf24; /* Amber 400 */
+  --primary: #050249; /* Cedexx Deep Blue */
+  --primary-light: #23d9b0; /* Cedexx Aqua */
+  --primary-dark: #030130; 
+  --accent: #23d9b0; 
   --background: #ffffff;
   --foreground: #0f172a;
   --muted: #64748b;
   --card: rgba(255, 255, 255, 0.8);
   --glass: rgba(255, 255, 255, 0.1);
-  --border: rgba(6, 78, 59, 0.1);
+  --border: rgba(5, 2, 73, 0.1);
 }
 
 [data-theme='dark'] {

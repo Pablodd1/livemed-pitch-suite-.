@@ -1,6 +1,6 @@
-# LiveMedConnect | Interactive Pitch Suite 2026
+# Cedexx | Interactive Pitch Suite 2026
 
-Welcome to the premium interactive pitch suite for **LiveMedConnect**. This project transforms your static 11-slide PDF deck into a high-end, multi-format digital experience.
+Welcome to the premium interactive pitch suite for **Cedexx**. This project transforms your static 11-slide PDF deck into a high-end, multi-format digital experience.
 
 ## ✨ Features
 
@@ -14,7 +14,7 @@ Welcome to the premium interactive pitch suite for **LiveMedConnect**. This proj
 
 1.  **Navigate to the project folder**:
     ```bash
-    cd livemed-pitch-suite
+    cd Cedexx-pitch-suite
     ```
 2.  **Install dependencies**:
     ```bash
@@ -43,4 +43,4 @@ Welcome to the premium interactive pitch suite for **LiveMedConnect**. This proj
 - **Typography**: Google Fonts (Outfit & Inter)
 
 ---
-*Created with ❤️ for LiveMedConnect*
+*Created with ❤️ for Cedexx*

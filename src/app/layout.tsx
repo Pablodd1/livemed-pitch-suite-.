@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' });
 
 export const metadata: Metadata = {
-  title: 'LiveMedConnect | Pitch Suite 2026',
+  title: 'Cedexx | Pitch Suite 2026',
   description: 'Transforming Healthcare Access with Advanced Technology',
 };
 
