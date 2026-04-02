@@ -397,7 +397,54 @@ export default function PitchSuite() {
         </div>
       </section>
 
-      {/* 08: PROJECTIONS */}
+      {/* 08: PORTFOLIO UTILITY & IMPACT */}
+      <section className="snap-start slide-section bg-slate-50">
+        <div className="max-w-6xl w-full">
+           <SlideHeader title="The Portfolio Multiplier" subtitle="Healthcare as a high-value utility." />
+           
+           <p className="text-xl text-slate-600 mb-12 max-w-2xl">
+              By adding Cedexx to a property portfolio, managers turn a cost-center 
+              into a powerful amenity that increases asset valuation and retention.
+           </p>
+
+           <div className="portfolio-impact-container">
+              <div className="valuation-box bg-blue-950 text-white">
+                 <div className="text-cyan-400 text-xs font-black uppercase tracking-widest mb-4">Current Asset Value</div>
+                 <div className="valuation-box-value">$165M</div>
+                 <div className="text-cyan-100/50 text-sm mt-4 font-medium italic">Standard Multifamily Asset</div>
+              </div>
+
+              <div className="valuation-box green-valuation-box shadow-2xl">
+                 <div className="text-blue-950/70 text-xs font-black uppercase tracking-widest mb-4">Projected Exit Value</div>
+                 <div className="valuation-box-value">$173,400,000</div>
+                 <div className="text-blue-950/50 text-sm mt-4 font-medium italic">With Cedexx Utility Integration</div>
+              </div>
+
+              <div className="valuation-box bg-white border-blue-100">
+                 <div className="text-blue-600 text-xs font-black uppercase tracking-widest mb-4">Valuation Alpha</div>
+                 <div className="valuation-box-value text-blue-950">$8,400,000</div>
+                 <div className="text-slate-400 text-sm mt-4 font-medium italic">Added Equity Value</div>
+              </div>
+           </div>
+
+           <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+              <div className="space-y-2">
+                 <div className="text-3xl font-black text-blue-950">15%</div>
+                 <div className="text-slate-500 font-bold text-xs uppercase tracking-widest">Retention Boost</div>
+              </div>
+              <div className="space-y-2">
+                 <div className="text-3xl font-black text-blue-950">$1.2M</div>
+                 <div className="text-slate-500 font-bold text-xs uppercase tracking-widest">Annual Savings</div>
+              </div>
+              <div className="space-y-2">
+                 <div className="text-3xl font-black text-blue-950">HIPAA</div>
+                 <div className="text-slate-500 font-bold text-xs uppercase tracking-widest">Compliant Ready</div>
+              </div>
+           </div>
+        </div>
+      </section>
+
+      {/* 09: PROJECTIONS */}
       <section className="snap-start slide-section bg-cyan-50">
         <div className="max-w-6xl w-full">
            <SlideHeader title="Clear Path To Scale" subtitle="Subscriber and Revenue Projections." />
@@ -560,9 +607,26 @@ export default function PitchSuite() {
                Invest Now
             </button>
             
-            <div className="mt-24 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-8 opacity-50">
-               <div className="text-xl font-bold tracking-tighter">Cedexx</div>
-               <div className="text-sm">© 2026 Transforming Healthcare Access with Advanced Technology.</div>
+            <div className="mt-24 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-12 opacity-80">
+              <div className="text-xl font-bold tracking-tighter text-left">
+                Cedexx
+                <div className="text-[10px] text-cyan-400 font-black tracking-[0.3em] uppercase mt-1">Health Tech</div>
+              </div>
+              
+              <div className="flex flex-col md:flex-row gap-10 text-sm">
+                <div className="flex flex-col items-center md:items-start">
+                  <span className="text-cyan-500 uppercase text-[9px] font-black tracking-widest mb-1">Inquiries</span>
+                  <a href="mailto:info@cedexx.net" className="font-bold hover:text-cyan-400">info@cedexx.net</a>
+                </div>
+                <div className="flex flex-col items-center md:items-start">
+                  <span className="text-cyan-500 uppercase text-[9px] font-black tracking-widest mb-1">Direct</span>
+                  <a href="tel:9546246744" className="font-bold hover:text-cyan-400">(954) 624-6744</a>
+                </div>
+              </div>
+
+              <div className="text-xs text-slate-400 max-w-[200px] text-right">
+                © 2026 Transforming Healthcare Access with Advanced Technology.
+              </div>
             </div>
          </div>
       </section>
