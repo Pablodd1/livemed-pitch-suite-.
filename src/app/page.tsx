@@ -409,21 +409,21 @@ export default function PitchSuite() {
 
            <div className="portfolio-impact-container">
               <div className="valuation-box bg-blue-950 text-white">
-                 <div className="text-cyan-400 text-xs font-black uppercase tracking-widest mb-4">Current Asset Value</div>
-                 <div className="valuation-box-value">$165M</div>
-                 <div className="text-cyan-100/50 text-sm mt-4 font-medium italic">Standard Multifamily Asset</div>
+                 <div className="text-cyan-400 text-[10px] font-black uppercase tracking-[0.2em] mb-4">Annual NOI Multiplication</div>
+                 <div className="valuation-box-value">$420,000</div>
+                 <div className="text-cyan-100/50 text-xs mt-4 font-bold uppercase tracking-widest">Direct Portfolio Revenue</div>
               </div>
 
-              <div className="valuation-box green-valuation-box shadow-2xl">
-                 <div className="text-blue-950/70 text-xs font-black uppercase tracking-widest mb-4">Projected Exit Value</div>
-                 <div className="valuation-box-value">$173,400,000</div>
-                 <div className="text-blue-950/50 text-sm mt-4 font-medium italic">With Cedexx Utility Integration</div>
+              <div className="valuation-box green-valuation-box shadow-2xl scale-105 border-0">
+                 <div className="text-blue-950/70 text-[10px] font-black uppercase tracking-[0.2em] mb-4">Asset Valuation Expansion</div>
+                 <div className="valuation-box-value">$8,400,000</div>
+                 <div className="text-blue-950/50 text-xs mt-4 font-bold uppercase tracking-widest">At 5.0% Exit Cap Rate</div>
               </div>
 
               <div className="valuation-box bg-white border-blue-100">
-                 <div className="text-blue-600 text-xs font-black uppercase tracking-widest mb-4">Valuation Alpha</div>
-                 <div className="valuation-box-value text-blue-950">$8,400,000</div>
-                 <div className="text-slate-400 text-sm mt-4 font-medium italic">Added Equity Value</div>
+                 <div className="text-blue-600 text-[10px] font-black uppercase tracking-[0.2em] mb-4">Utility Delta</div>
+                 <div className="valuation-box-value text-blue-950">20X</div>
+                 <div className="text-slate-400 text-xs mt-4 font-bold uppercase tracking-widest">Valuation Multiplier</div>
               </div>
            </div>
 

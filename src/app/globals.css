@@ -91,12 +91,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .valuation-box-value {
-    font-size: clamp(1.5rem, 4vw, 3.5rem); 
+    font-size: clamp(1.5rem, 5vw, 3.5rem); 
     font-weight: 900;
-    white-space: nowrap;
-    overflow: hidden; 
-    text-overflow: ellipsis;
-    line-height: 1;
+    line-height: 1.1;
+    word-break: break-all;
+    display: block;
+    width: 100%;
 }
 
 .green-valuation-box {
