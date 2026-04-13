@@ -109,7 +109,7 @@ export default function PDFExport() {
 
       <section className="h-[1440px] bg-blue-950 text-white flex flex-col items-center justify-center p-20">
           <h2 className="text-6xl font-black mb-12">Join The Future Of Care.</h2>
-          <div className="text-3xl text-cyan-400 font-bold uppercase tracking-widest">Cedexx.com</div>
+          <div className="text-3xl text-cyan-400 font-bold uppercase tracking-widest">Cedexx.net</div>
       </section>
 
     </main>
